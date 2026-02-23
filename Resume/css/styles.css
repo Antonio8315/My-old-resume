@@ -1,0 +1,59 @@
+body {font-family: 'Montserrat', sans-serif; background-color: rgb(157, 202, 202);  padding: 40px;}
+/* Wrapper */
+.Wrapper {display: flex; flex-direction: row-reverse; background-color: white; width: 1200px; height: 1450px; margin: 0 auto; }
+
+/* margin2 */
+.margin2{padding: 40px 30px 40px 30px; background-color: rgb(229, 237, 245); display: flex;flex-direction: row-reverse; }
+
+/* Content */
+.main_content{padding-left: 88px; padding-right: 216px;background-color: white; box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);}
+
+/* About me */
+.my_profetion{margin-top: 102px; margin-bottom: 18px ; font-style: normal; font-weight: 700; font-size: 14px; line-height: 17px; margin-bottom: 18px;}
+.my_name{font-style: normal; font-weight: 700; font-size: 45px; line-height: 55px; margin: 0;}
+h2 {font-size: 35px;}
+.progect-item {font-style: normal; font-weight: 700; font-size: 14px; line-height: 24px; color: #000000;}
+.about-me-container{margin-bottom: 64px;}
+.main_content-title{font-style: normal; font-weight: 700; font-size: 22px; line-height: 27px; margin: 0 0 8px 0;}
+
+/* Progects */
+.progect-list{padding: 0 0 0 16px; margin: 0;}
+.progects-conteiner{margin-bottom: 48px;}
+.progect-item-descr{font-style: normal; font-weight: 400; font-size: 14px; line-height: 24px; color: #595959;}
+.progect-item-link{font-style: normal; font-weight: 400; font-size: 14px; line-height: 24px; text-decoration-line: underline;  color: #005FFF; }
+
+/* My_description */
+.my_description{width: 525px; left: 498px; font-style: normal; font-weight: 400; font-size: 14px; line-height: 24px; color: #595959;}
+
+/* Work-expirience */
+.work-expirience-conteiner{margin-bottom: 44px;}
+.work-expirience-position{font-style: normal; font-weight: 700; font-size: 16px; line-height: 20px; margin: 0;}
+.work-expirience-place{margin-bottom: 16px;}
+.work-expirience-company{color: #6D9BF5;}
+.work-period{font-style: normal; font-weight: 400; font-size: 12px; line-height: 15px; color: #A8A8A8; margin: 12px 0 8px 0;}
+.work-duties{font-style: normal; font-weight: 400; font-size: 14px; line-height: 24px; color: #595959; }
+.work-duties-list{margin: 0; padding: 14px;}
+
+/* Education */
+.profetion-type{font-style: normal; font-weight: 700; font-size: 14px; line-height: 17px; margin: 0; padding: 0px;}
+.education-place{color: #6D9BF5; font-style: normal; font-weight: 700; font-size: 16px; line-height: 20px; margin: 0; padding:12px 0 11px 0;}
+
+/* Бокова панель */
+.left_panel{background-color: rgb(166, 180, 205); padding: 30px 0px 30px 0px; width: 350px; box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);}
+
+/* Photo */
+
+
+/* Contscts */
+.contacts{padding: 40px 0px 0px 40px;}
+.teach_skills{padding: 30px 0px 0px 40px;}
+.soft_skills{padding: 30px 0px 0px 40px;}
+
+/* Contacts-type */
+.contacts-type{font-weight: 700; font-size: 14px; line-height: 24px;}
+.contacts-item{margin:0;}
+.contacts-number{font-style: normal; font-weight: 400; font-size: 14px; line-height: 24px; color: #161D2A;}
+.contacts-email{font-style: normal; font-weight: 400; font-size: 14px; line-height: 24px; color:#2979FF}
+.skills-list{margin:0; padding-left: 12px;}
+.skills-list-item{color: #6D9BF5;}
+.skills-list-text{font-style: normal; font-weight: 400; font-size: 14px; line-height: 24px; color: #161D2A;}
